@@ -8,4 +8,10 @@
     <color name="color_boton_texto">#FFFFFFFF</color>
     <color name="verde_oscuro">#FF006400</color>
     <color name="azul_cielo">#FF87CEEB</color>
+
+    <color name="fondo_celeste">#E6F7FF</color>
+    <color name="borde_celeste">#00B4D8</color>
+
+    <color name="color_celeste">#00B4D8</color>
+    <color name="color_celeste_oscuro">#0077B6</color>
 </resources>

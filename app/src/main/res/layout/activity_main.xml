@@ -13,13 +13,19 @@
         android:gravity="center">
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Calculadora de Propinas para grupos tacaños"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:color="@color/mi_color_primario"
-            android:layout_marginBottom="20dp"/>
+            android:background="@color/fondo_celeste"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:backgroundTint="@color/fondo_celeste"
+            android:outlineAmbientShadowColor="@color/borde_celeste"
+            android:elevation="4dp"/>
 
 
 
@@ -137,6 +143,11 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:textSize="18sp"
-            android:visibility="gone"/>
+            android:background="@color/fondo_celeste"
+            android:padding="16dp"
+            android:textColor="#000000"
+            android:visibility="gone"
+            android:backgroundTint="@color/fondo_celeste"
+            android:outlineAmbientShadowColor="@color/borde_celeste"/>
     </LinearLayout>
 </ScrollView>
