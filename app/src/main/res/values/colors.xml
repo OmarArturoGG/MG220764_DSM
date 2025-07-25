@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mi_color_primario">#FF6200EE</color>
+    <color name="mi_color_texto">#FF000000</color>
+    <color name="color_boton_fondo">#FF03DAC5</color>
+    <color name="color_boton_texto">#FFFFFFFF</color>
+    <color name="verde_oscuro">#FF006400</color>
+    <color name="azul_cielo">#FF87CEEB</color>
+</resources>

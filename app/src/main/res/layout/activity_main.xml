@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculadora de Propinas para grupos tacaños"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:color="@color/mi_color_primario"
+            android:layout_marginBottom="20dp"/>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monto Total"
+            android:textSize="18sp"/>
+
+        <EditText
+            android:id="@+id/etMontoTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="Total"
+            android:textSize="18sp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número de Personas"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etNumeroPersonas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="Ingrese el numero de personas"
+            android:textSize="18sp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Propina"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgOpcionesPropina"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rb10Porciento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10%"/>
+
+            <RadioButton
+                android:id="@+id/rb15Porciento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15%"/>
+
+            <RadioButton
+                android:id="@+id/rb20Porciento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="20%"/>
+
+            <RadioButton
+                android:id="@+id/rbOtra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Otro"/>
+
+            <EditText
+                android:id="@+id/etPropinaPersonalizada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:hint="Ingrese porcentaje"
+                android:visibility="gone"/>
+        </RadioGroup>
+
+
+        <CheckBox
+            android:id="@+id/cbIncluirIVA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Incluir IVA (16%)"
+            android:layout_marginTop="10dp"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnCalcular"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calcular"
+                android:layout_marginRight="20dp"/>
+
+
+            <Button
+                android:id="@+id/btnLimpiar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Limpiar"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="18sp"
+            android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>
